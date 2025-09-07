@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Common\Pagination.fs" />
+    <Compile Include="Common\Result.fs" />
+    <Compile Include="Common\Json.fs" />
+    <Compile Include="Common\Database.fs" />
+    <None Include="People\people.http" />
+    <Compile Include="People\Models.fs" />
+    <Compile Include="People\Data.fs" />
+    <Compile Include="People\Handlers.fs" />
+    <Compile Include="People\Route.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <PackageReference Include="Dapper.FSharp" Version="4.6.1" />
+    <PackageReference Include="Falco" Version="4.*" />
+    <PackageReference Include="FSharp.SystemTextJson" Version="1.3.13" />
+    <PackageReference Include="FSharpPlus" Version="1.6.1" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.8" />
+  </ItemGroup>
+</Project>
